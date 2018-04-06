@@ -5,5 +5,5 @@ To update shebang (it is recommended to do this frequently), type `shebang updat
 ### Installing a package
 To install a Shebang package, you can type `shebang install <username>/<repository>`. If this process fails, the main cause could be because you are running an outdated version of Shebang. Follow the steps above if you would like to know how to update Shebang.
 
-### # Removing a package
+### Removing a package
 If you want to remove a package from your local files, type `shebang remove <package-id>` into the terminal. This will not only remove the files from the package itselves, but it will also attempt to unlink the symlinks created within the package installation process.
